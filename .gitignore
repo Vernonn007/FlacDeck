@@ -1,0 +1,5 @@
+build/
+*.elf
+*.pkg
+host/host_test
+preview_*.png

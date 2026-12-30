@@ -1,0 +1,18 @@
+# USB drives are always scanned completely, whatever the folder names.
+# music= adds folders on the internal drive (up to 6 lines).
+music=/dev_hdd0/music
+music=/dev_hdd0/game/FLAC00001/USRDIR/music
+
+# The rest are first-run defaults: what you choose in the app is remembered
+# in settings.txt and wins.
+# audio=stereo | 5.1 | 7.1      upmix=on | off
+audio=stereo
+upmix=on
+
+# waves=off | half | full   how much the background follows the music
+waves=full
+
+# video=1080  never drop to 720p, even if the frame rate suffers
+# video=system  keep the resolution set in the PS3 menu
+# video=720   always draw at 720p and let the RSX scale up to 1080p
+# video=cpu   don't use the RSX for copying (slow; only for troubleshooting)
